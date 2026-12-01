@@ -1,0 +1,16 @@
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Other people's notebooks kept locally for study. Not part of this project.
+reference_notebooks/
+
+# Superseded drafts. The current report is in final_reports/.
+old_reports/
+
+# Exam preparation notes kept on this machine only.
+01_Project_Documentation/VIVA_PREPARATION_GUIDE.md
+01_Project_Documentation/FINAL_VIVA_PREPARATION.md

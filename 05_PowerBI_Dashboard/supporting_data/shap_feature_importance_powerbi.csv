@@ -1,0 +1,11 @@
+Feature_Code,Business_Feature_Name,Category,Mean_Absolute_SHAP,Impact_Direction
+month,Month of Last Contact,Campaign Timing,0.3409,High seasonal variation; Mar/Sep/Oct positive
+poutcome_success,Prior Campaign Success,Customer History,0.2698,Strong positive driver for subscription
+contact_unknown,Unknown Contact Channel,Channel,0.2364,Strong negative driver (poor contact quality)
+day,Day of Month,Campaign Timing,0.2152,Mid-to-end of month pattern variation
+balance,Account Balance (EUR),Financial Profile,0.208,Higher balance strongly increases likelihood
+housing,Housing Loan Status,Financial Profile,0.1742,Having housing loan reduces likelihood
+age,Customer Age,Demographics,0.158,Younger (<35) and older (>56) have higher likelihood
+campaign,Contacts During Campaign,Campaign Intensity,0.1415,Contacts > 4 negatively impacts conversion
+loan,Personal Loan Status,Financial Profile,0.0895,Having personal loan reduces likelihood
+was_previously_contacted,Previously Contacted Flag,Customer History,0.0812,Prior relationship increases likelihood

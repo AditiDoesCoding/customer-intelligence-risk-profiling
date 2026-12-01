@@ -1,0 +1,6 @@
+Priority_Tier,Segment_Name,Targeting_Rule,Customer_Count,Subscription_Rate_Pct,Strategic_Action
+Tier 1 - High Priority,Past Campaign Successes,Prior Campaign Outcome = Success,1071,91.3,Immediate automated top-of-list outreach via preferred channel
+Tier 1 - High Priority,Retired & Senior Investors,Job = Retired OR Age >= 65,836,67.3,Tailored wealth-preservation and fixed-income term deposit offerings
+Tier 1 - High Priority,Affluent Debt-Free Customers,"Balance >= 2,500 EUR AND Housing Loan = No AND Personal Loan = No",1146,68.8,High-yield term deposit campaigns highlighting competitive interest rates
+Tier 2 - Medium Priority,Young Unencumbered Savers,Age <= 35 AND Housing Loan = No AND Personal Loan = No,1891,63.9,Digital/cellular outreach with flexible tenures and mobile onboarding
+Tier 3 - Deprioritize,Debt-Burdened Middle-Aged Workers,Age 36-55 AND Housing Loan = Yes AND Personal Loan = Yes,434,29.5,Suppress from cold term deposit outbound calls; offer debt restructuring

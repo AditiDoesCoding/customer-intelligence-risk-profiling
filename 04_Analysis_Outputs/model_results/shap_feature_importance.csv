@@ -1,0 +1,11 @@
+Feature,Mean |SHAP|
+month,0.34090278
+poutcome_success,0.269815
+contact_unknown,0.23641223
+day,0.2152035
+balance,0.20797569
+age,0.17398351
+housing,0.17292589
+contact_cellular,0.13582082
+pdays,0.118031345
+campaign,0.11055941
